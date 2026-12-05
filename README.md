@@ -1,1 +1,4 @@
-# Moj prvi repo
+# My first repo
+
+Cars and tech enthusiast
+
